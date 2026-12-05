@@ -76,9 +76,9 @@ const Main = () => {
 									communities’ norms.
 									<br />
 									Toward this vision, I have examined how different community
-									norms shape AI use, how those norms define ethics, what
-									harms, including new forms of labor, emerge or spill over onto
-									people outside the community, and how
+									norms shape AI use, what harms, including new forms of
+									labor, emerge or spill over onto people outside the
+									community, and how
 									responsibility emerges within it. The most recent project of
 									my dissertation studies how communities differ in
 									establishing ethical norms for the use of personal likeness
