@@ -135,7 +135,7 @@ const Main = () => {
 								<Button
 									size="small"
 									component="a"
-									href="https://substack.com/@purplecoffee/posts"
+									href="https://substack.com/@littlenoisy/posts"
 									target="_blank"
 									rel="noopener noreferrer"
 									sx={{ mt: 0.5, textTransform: "none", color: "#11413f" }}
