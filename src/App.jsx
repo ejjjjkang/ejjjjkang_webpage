@@ -1,4 +1,5 @@
-import { Stack, Container } from "@mui/material";
+import { Stack, Container, IconButton, Tooltip } from "@mui/material";
+import DiamondIcon from "@mui/icons-material/Diamond";
 import "./App.css";
 import Menubar from "./wrappers/Menubar";
 import Projects from "./sections/Projects";
@@ -16,7 +17,13 @@ function App() {
 		<Container
 			className="inter-500"
 			id="me"
-			sx={{ position: "relative", backgroundColor: "white", pt: "56px" }}
+			sx={{
+				position: "relative",
+				backgroundColor: "white",
+				pt: "56px",
+				minHeight: "100vh",
+				boxShadow: "0 0 24px rgba(0, 0, 0, 0.06)",
+			}}
 		>
 			{/* Client-only: reads `window` during render, so it must not run in the
 			    prerender pass (scripts/prerender.mjs). */}
@@ -39,6 +46,24 @@ function App() {
 				{/* <ReadingList /> */}
 				{/* <DailyLog /> */}
 			</Stack>
+			{/* Creative mode: placeholder for now, behavior to come later */}
+			<Tooltip title="Creative mode">
+				<IconButton
+					aria-label="Creative mode"
+					sx={{
+						position: "fixed",
+						bottom: 24,
+						right: 24,
+						zIndex: 1200,
+						color: "#8a579c",
+						backgroundColor: "#f4ebf7",
+						boxShadow: "0 2px 8px rgba(0, 0, 0, 0.15)",
+						"&:hover": { backgroundColor: "#bf55cf", color: "#ffffff" },
+					}}
+				>
+					<DiamondIcon />
+				</IconButton>
+			</Tooltip>
 			<Stack
 				component="footer"
 				sx={{
@@ -50,6 +75,17 @@ function App() {
 					fontSize: "0.85rem",
 				}}
 			>
+				<a
+					href="#me"
+					style={{
+						color: "#8a579c",
+						textDecoration: "none",
+						fontWeight: 600,
+						marginBottom: "8px",
+					}}
+				>
+					↑ Back to top
+				</a>
 				© {new Date().getFullYear()} Eun Jeong Kang. All rights reserved.
 			</Stack>
 		</Container>

@@ -79,8 +79,13 @@ const PublicationCardWrapper = ({
 									<ButtonWrapper link={entry.link_pdf} text="PDF" />
 								</>
 							) : (
-								<Stack sx={{ mr: 1, mt: 2 }}>
-									<Button variant="outlined" disabled>
+								<Stack sx={{ mr: 0.5, mt: 1 }}>
+									<Button
+										variant="text"
+										size="small"
+										disabled
+										sx={{ minWidth: 0, px: 1, py: 0.25, fontSize: "0.75rem" }}
+									>
 										To appear
 									</Button>
 								</Stack>

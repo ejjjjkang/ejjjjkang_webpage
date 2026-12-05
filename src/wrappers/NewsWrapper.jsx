@@ -10,10 +10,10 @@ const NewsWrapper = ({ children, date }) => {
 				pb: 1,
 				borderBottom: "1px solid",
 				borderColor: "divider",
-				fontSize: "0.95rem",
+				fontSize: "0.85rem",
 			}}
 		>
-			<Stack sx={{ whiteSpace: "nowrap", minWidth: { md: "110px", xs: "80px" }, fontSize: { xs: "0.8rem", md: "1rem" } }}>{date}</Stack>
+			<Stack sx={{ whiteSpace: "nowrap", minWidth: { md: "110px", xs: "80px" }, fontSize: { xs: "0.75rem", md: "0.85rem" } }}>{date}</Stack>
 			<Stack
 				sx={{
 					fontWeight: 400,

@@ -65,26 +65,21 @@ const Main = () => {
 									My research investigates how individuals can remain
 									accountable when using emerging technologies, and designs
 									interventions that help them communicate their work when
-									attribution is obscure. As creating with AI becomes easier,
-									and so does deceiving others, authenticity and trust in human
-									relationships grow increasingly important. My goal is to
+									attribution is obscure. My goal is to
 									propose practical infrastructure for{" "}
 									<strong>
 										<em>‘Accountable Community-centered AI’</em>: AI built
 										around the values of the communities it serves.
-									</strong> I am wary of how visibility can be
-									blindly manipulated in ways that persistently hide
-									meaningful values.
-									<br />
-									Toward this vision, I have examined how different community
+									</strong> I am wary of how visibility can
+									blindly manipulate meaningful values, leaving them
+									persistently hidden.
+									<p>
+										Toward this vision, I have examined how different community
 									norms shape AI use, what harms, including new forms of
 									labor, emerge or spill over onto people outside the
 									community, and how
-									responsibility emerges within it. The most recent project of
-									my dissertation studies how communities differ in
-									establishing ethical norms for the use of personal likeness
-									in AI-generated video.
-									<br />
+									responsibility emerges within it.
+									</p>
 									<p>
 										Previously, I worked as a digital marketing strategist and
 										front-end developer, designing brand experiences that
@@ -156,7 +151,7 @@ const Main = () => {
 											sx={{
 												whiteSpace: "nowrap",
 												minWidth: { md: "110px", xs: "80px" },
-												fontSize: { xs: "0.8rem", md: "1rem" },
+												fontSize: { xs: "0.75rem", md: "0.85rem" },
 											}}
 										>
 											{essay.date}
@@ -171,7 +166,11 @@ const Main = () => {
 										>
 											<Link
 												to={`/essay/${essay.id}`}
-												style={{ color: "#8a579c", textDecoration: "none" }}
+												style={{
+													color: "#8a579c",
+													textDecoration: "none",
+													fontSize: "0.85rem",
+												}}
 											>
 												{essay.title}
 											</Link>

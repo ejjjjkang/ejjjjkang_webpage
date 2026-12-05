@@ -1,5 +1,15 @@
 import { Button, Stack } from "@mui/material";
 
+const smallLinkSx = {
+	minWidth: 0,
+	px: 1,
+	py: 0.25,
+	fontSize: "0.75rem",
+	fontWeight: 600,
+	color: "#8a579c",
+	"&:hover": { backgroundColor: "#f4ebf7" },
+};
+
 const ButtonWrapper = ({
 	link,
 	text,
@@ -10,8 +20,8 @@ const ButtonWrapper = ({
 }) => {
 	if (link) {
 		return (
-			<Stack sx={{ mr: 1, mt: 2 }}>
-				<Button variant="outlined" href={link} target="_blank">
+			<Stack sx={{ mr: 0.5, mt: 1 }}>
+				<Button variant="text" size="small" sx={smallLinkSx} href={link} target="_blank">
 					{text}
 				</Button>
 			</Stack>
@@ -20,17 +30,18 @@ const ButtonWrapper = ({
 
 	if (abs) {
 		return (
-			<Stack sx={{ mr: 1, mt: 2 }}>
+			<Stack sx={{ mr: 0.5, mt: 1 }}>
 				<Button
 					key={index}
-					variant="outlined"
+					variant="text"
+					size="small"
+					sx={smallLinkSx}
 					onClick={() => handleClick(index)}
 					style={
 						activeIndex == index
 							? {
 									backgroundColor: "#bf55cf",
 									color: "white",
-									borderColor: "white",
 							  }
 							: null
 					}
