@@ -62,11 +62,27 @@ const Main = () => {
 										Dr. Susan Fussell
 									</a>
 									. <br />
-									My research focuses on understanding how emerging technologies
-									shape end-users' experiences and on designing interventions
-									that help end-users leverage these technologies in
-									accountable ways. Recently, I have been investigating trust
-									and safety issues in open-source AI models.
+									My research investigates how individuals can remain
+									accountable when using emerging technologies, and designs
+									interventions that help them communicate their work when
+									attribution is obscure. As creating with AI becomes easier,
+									and so does deceiving others, authenticity and trust in human
+									relationships grow increasingly important. My goal is to
+									propose practical infrastructure for{" "}
+									<em>‘Accountable Community-centered AI’</em>: AI built around
+									the values of the
+									communities it serves. I am wary of how visibility can be
+									blindly manipulated in ways that dismiss marginalized
+									communities’ norms.
+									<br />
+									Toward this vision, I have examined how different community
+									norms shape AI use, how those norms define ethics, what
+									harms, including new forms of labor, emerge or spill over onto
+									people outside the community, and how
+									responsibility emerges within it. The most recent project of
+									my dissertation studies how communities differ in
+									establishing ethical norms for the use of personal likeness
+									in AI-generated video.
 									<br />
 									<p>
 										Previously, I worked as a digital marketing strategist and
