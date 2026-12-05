@@ -238,35 +238,35 @@ export const story_content = [
 
 export const news_content = [
 	{
-		date: "October, 2026",
+		date: "Oct, 2026",
 		content: "Visited Malmö, Sweden to attend AIES 2026.",
 		featureds: true,
 	},
 	{
-		date: "September, 2026",
+		date: "Sep, 2026",
 		content:
 			"Gave a talk at 'Girls' Programming,' sharing my research on how AI shapes entertainment culture.",
 		featureds: true,
 	},
 	{
-		date: "July, 2026",
+		date: "Jul, 2026",
 		content:
 			"My paper studying open model marketplace got accepted to AIES 2026!",
 		featureds: true,
 	},
 	{
-		date: "June, 2026",
+		date: "Jun, 2026",
 		content:
 			"I passed my A-exam. I will investigate the accountability of AI remixers as intermediaries in the AI supply chain.",
 		featureds: true,
 	},
 	{
-		date: "June, 2026",
+		date: "Jun, 2026",
 		content: "Will be attending FAccT 2026 Doctoral Consortium",
 		featureds: true,
 	},
 	{
-		date: "April, 2026",
+		date: "Apr, 2026",
 		content: (
 			<>
 				Attending CHI 2026! I will attend a workshop
@@ -287,7 +287,7 @@ export const news_content = [
 		featureds: true,
 	},
 	{
-		date: "April, 2025",
+		date: "Apr, 2025",
 		content:
 			"Will be attending CHI 2025! I will present a poster and my collaborator will present a paper.",
 		featureds: true,
