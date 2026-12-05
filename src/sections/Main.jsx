@@ -72,8 +72,8 @@ const Main = () => {
 									<em>‘Accountable Community-centered AI’</em>: AI built around
 									the values of the
 									communities it serves. I am wary of how visibility can be
-									blindly manipulated in ways that dismiss marginalized
-									communities’ norms.
+									blindly manipulated in ways that persistently hide
+									meaningful values.
 									<br />
 									Toward this vision, I have examined how different community
 									norms shape AI use, what harms, including new forms of
