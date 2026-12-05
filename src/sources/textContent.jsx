@@ -238,6 +238,17 @@ export const story_content = [
 
 export const news_content = [
 	{
+		date: "October, 2026",
+		content: "Visited Malmö, Sweden to attend AIES 2026.",
+		featureds: true,
+	},
+	{
+		date: "September, 2026",
+		content:
+			"Gave a talk at 'Girls' Programming,' sharing my research on how AI shapes entertainment culture.",
+		featureds: true,
+	},
+	{
 		date: "July, 2026",
 		content:
 			"My paper studying open model marketplace got accepted to AIES 2026!",

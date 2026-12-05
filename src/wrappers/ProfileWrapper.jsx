@@ -41,6 +41,16 @@ const ProfileWrapper = () => {
 					<LinkedInIcon fontSize="large" />
 				</LinkChipWrapper>
 			</Stack>
+			<Stack
+				sx={{
+					pt: 1.5,
+					color: "#bababa",
+					fontSize: "0.85rem",
+					textAlign: "center",
+				}}
+			>
+				eunkang [at] infosci [dot] cornell [dot] edu
+			</Stack>
 		</Stack>
 	);
 };

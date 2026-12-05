@@ -7,9 +7,8 @@ const ThumbnailWrapper = ({ children }) => {
 				style={{
 					borderRadius: "12px",
 					width: "100%",
-					maxHeight: "240px",
-					objectFit: "contain",
-					objectPosition: "left top",
+					height: "200px",
+					objectFit: "cover",
 				}}
 				src={children}
 				alt="thumbnail"

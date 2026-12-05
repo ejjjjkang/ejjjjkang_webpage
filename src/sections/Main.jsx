@@ -69,9 +69,10 @@ const Main = () => {
 									and so does deceiving others, authenticity and trust in human
 									relationships grow increasingly important. My goal is to
 									propose practical infrastructure for{" "}
-									<em>‘Accountable Community-centered AI’</em>: AI built around
-									the values of the
-									communities it serves. I am wary of how visibility can be
+									<strong>
+										<em>‘Accountable Community-centered AI’</em>: AI built
+										around the values of the communities it serves.
+									</strong> I am wary of how visibility can be
 									blindly manipulated in ways that persistently hide
 									meaningful values.
 									<br />
