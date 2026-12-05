@@ -88,22 +88,6 @@ const Main = () => {
 										Previously, I worked as a digital marketing strategist and
 										front-end developer, designing brand experiences that
 										incorporate multiple stakeholders' values into advertising.
-										Drawing on this background, I have studied the societal
-										impacts of AI technologies on end-users (
-										<a
-											className="inline_link"
-											href="https://ai-cultures.github.io/papers/when_ai_meets_the_k_pop_cultur.pdf"
-										>
-											fans
-										</a>
-										,{" "}
-										<a
-											className="inline_link"
-											href="https://doi.org/10.1145/3544548.3581386"
-										>
-											creators
-										</a>
-										).
 									</p>
 								</p>
 							</Stack>
