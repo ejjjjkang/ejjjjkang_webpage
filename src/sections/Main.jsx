@@ -63,18 +63,17 @@ const Main = () => {
 									</a>
 									. <br />
 									My research focuses on understanding how emerging technologies
-									shape end-user experiences and how to design interventions
-									that enable end-users to leverage technologies in accountable
-									ways Recently, I am interested in understanding trust and
-									safety issues in open source AI models.
+									shape end-users' experiences and on designing interventions
+									that help end-users leverage these technologies in
+									accountable ways. Recently, I have been investigating trust
+									and safety issues in open-source AI models.
 									<br />
 									<p>
 										Previously, I worked as a digital marketing strategist and
-										front-end developer that designs brand experience and
-										incorporates multi-stakeholders' values with advertisements.
-										Drawing on these experiences, I engaged in research projects
-										that investigated societal impacts of AI technologies on
-										end-users (
+										front-end developer, designing brand experiences that
+										incorporate multiple stakeholders' values into advertising.
+										Drawing on this background, I have studied the societal
+										impacts of AI technologies on end-users (
 										<a
 											className="inline_link"
 											href="https://ai-cultures.github.io/papers/when_ai_meets_the_k_pop_cultur.pdf"
