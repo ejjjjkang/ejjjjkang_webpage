@@ -74,7 +74,7 @@ const Main = () => {
 									blindly manipulate meaningful values, leaving them
 									persistently hidden.
 									<p>
-										Toward this vision, I have examined how different community
+										Toward this vision, as an HCI researcher, I have examined how different community
 									norms shape AI use, what harms, including new forms of
 									labor, emerge or spill over onto people outside the
 									community, and how
