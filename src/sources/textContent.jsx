@@ -238,6 +238,11 @@ export const story_content = [
 
 export const news_content = [
 	{
+		date: "Dec, 2026",
+		content: "My paper got accepted to CHI 2027! See you in Pittsburgh!",
+		featureds: true,
+	},
+	{
 		date: "Oct, 2026",
 		content: "Visited Malmö, Sweden to attend AIES 2026.",
 		featureds: true,
